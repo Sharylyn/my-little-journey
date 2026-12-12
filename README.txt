@@ -4,3 +4,5 @@ Update: export backup in the existing app first. Upload these files to the SAME 
 1.2: Personal Expense defaults to Me with no split inputs. Split Cost provides payer dropdown, member checkboxes, select all and individual custom MYR shares. Existing expense fields and storage keys are retained.
 
 1.3: compact header, language in Passport Settings, grouped collapsible expenses and repayments, category list/order and rename, integer-cent equal shares and normalized existing balances. Existing category records remain visible even if removed from the configured list. Legacy custom shares are proportionally reconciled to the recorded total if needed.
+
+Beta 1.4: reusable categorized packing templates, recipient-only import, passport stamps by year. Existing journey-v1 storage retained.
