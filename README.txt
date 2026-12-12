@@ -6,3 +6,5 @@ Update: export backup in the existing app first. Upload these files to the SAME 
 1.3: compact header, language in Passport Settings, grouped collapsible expenses and repayments, category list/order and rename, integer-cent equal shares and normalized existing balances. Existing category records remain visible even if removed from the configured list. Legacy custom shares are proportionally reconciled to the recorded total if needed.
 
 Beta 1.4: reusable categorized packing templates, recipient-only import, passport stamps by year. Existing journey-v1 storage retained.
+
+Beta 1.5: collapsible recipient/item groups, no repeated nightly tiles, simplified checklist template menu. Original bookings and journey-v1 storage preserved.
