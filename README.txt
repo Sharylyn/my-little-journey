@@ -1,3 +1,3 @@
-My Little Journey Beta 1.6
-Upload all eight files to the existing GitHub Pages repository. Export backup first. Offline cache v1.6; same localStorage key journey-v1 and IndexedDB JourneyFiles.
-Changes: recipient notes, collapsible flights/hotels, booking and packing edit mode, bulk template editor and optional starter list, no separate packing quantity. Existing quantities preserved as notes when edited.
+My Little Journey Beta 1.7
+Upload all eight files to the existing GitHub Pages repository. Export backup first. Offline cache v1.7; same localStorage key journey-v1 and IndexedDB JourneyFiles.
+New: pending settlements by pair, itemised paid amounts and shares, partial repayments, net amount, copy and PNG summary, prefilled settlement. Fully balanced pairs clear from Pending only; expense and settlement histories remain. New transactions use ledger order. Legacy records did not record a common chronological sequence, so migration assumes existing expenses precede existing settlements. Recheck older balances if prior payments were followed by new expenses. All calculation uses integer MYR cents.
